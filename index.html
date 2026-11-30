@@ -23,7 +23,7 @@
   --red:#B8282B; --red-deep:#8E1C20; --red-soft:#F7E4E3;
   --bg:#FBF8F7; --surface:#FFFFFF; --surface-2:#F4EEEC;
   --ink:#1C1415; --muted:#6D5F60; --line:#E8DEDC;
-  --blue:#3B8BD0; --blue-soft:#DCEBF8; --green:#4E9C38; --green-soft:#E1F0DA; --orange:#E2772C; --orange-soft:#FBE7D8;
+  --blue:#3B8BD0; --blue-soft:#DCEBF8; --green:#4E9C38; --green-soft:#E1F0DA; --orange:#E2772C; --orange-soft:#FBE7D8; --purple:#7E57C2; --purple-soft:#EDE5F7;
   --amber:#C98A12; --ok:#2F7D4F;
   --booked:#C9BFBE; --hatch:#AFA3A2;
   --plan-bg:#F2ECEA; --plan-room:#E7EEF5; --plan-ink:#4C4142; --plan-wall:#9C8F90;
@@ -38,7 +38,7 @@
   --red:#E2484B; --red-deep:#B8282B; --red-soft:#3A1A1C;
   --bg:#120D0E; --surface:#1B1516; --surface-2:#241C1D;
   --ink:#F4ECEB; --muted:#AE9FA0; --line:#33292A;
-  --blue:#5AA4E4; --blue-soft:#17283A; --green:#6DBB52; --green-soft:#1A2A16; --orange:#F08B45; --orange-soft:#33210F;
+  --blue:#5AA4E4; --blue-soft:#17283A; --green:#6DBB52; --green-soft:#1A2A16; --orange:#F08B45; --orange-soft:#33210F; --purple:#A98BE0; --purple-soft:#261C38;
   --amber:#E3A83A; --ok:#53B07A; --booked:#3D3435; --hatch:#5B4F50;
   --plan-bg:#191314; --plan-room:#1B2430; --plan-ink:#CDBFC0; --plan-wall:#6A5C5D;
   --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px rgba(0,0,0,.35); color-scheme:dark}}
@@ -46,7 +46,7 @@
   --red:#E2484B; --red-deep:#B8282B; --red-soft:#3A1A1C;
   --bg:#120D0E; --surface:#1B1516; --surface-2:#241C1D;
   --ink:#F4ECEB; --muted:#AE9FA0; --line:#33292A;
-  --blue:#5AA4E4; --blue-soft:#17283A; --green:#6DBB52; --green-soft:#1A2A16; --orange:#F08B45; --orange-soft:#33210F;
+  --blue:#5AA4E4; --blue-soft:#17283A; --green:#6DBB52; --green-soft:#1A2A16; --orange:#F08B45; --orange-soft:#33210F; --purple:#A98BE0; --purple-soft:#261C38;
   --amber:#E3A83A; --ok:#53B07A; --booked:#3D3435; --hatch:#5B4F50;
   --plan-bg:#191314; --plan-room:#1B2430; --plan-ink:#CDBFC0; --plan-wall:#6A5C5D;
   --shadow:0 1px 2px rgba(0,0,0,.4),0 10px 30px rgba(0,0,0,.35); color-scheme:dark}
@@ -752,6 +752,7 @@ footer p{color:var(--hero-muted);font-size:14px}
         <button type="button" aria-pressed="false" data-tier="blue"><i class="dot" style="background:var(--blue)"></i>6 ft</button>
         <button type="button" aria-pressed="false" data-tier="green"><i class="dot" style="background:var(--green)"></i>8 ft</button>
         <button type="button" aria-pressed="false" data-tier="orange"><i class="dot" style="background:var(--orange)"></i>Sponsor booths</button>
+        <button type="button" aria-pressed="false" data-tier="purple"><i class="dot" style="background:var(--purple)"></i>Associate Sponsor booths</button>
       </div>
       <button type="button" class="toggle" id="tFlow" aria-pressed="true">Walking route</button>
       <button type="button" class="toggle" id="tOpen" aria-pressed="false">Hide booked booths</button>
@@ -767,6 +768,7 @@ footer p{color:var(--hero-muted);font-size:14px}
           <span class="k"><i class="sw" style="background:var(--blue)"></i>6 ft × 6 ft · ₹75,000</span>
           <span class="k"><i class="sw" style="background:var(--green)"></i>8 ft × 6 ft · ₹1,50,000</span>
           <span class="k"><i class="sw" style="background:var(--orange)"></i>Sponsor booths (Main and Associate Sponsors only)</span>
+          <span class="k"><i class="sw" style="background:var(--purple)"></i>Associate Sponsor booths (Associate Sponsors only)</span>
           <span class="k"><i class="sw booked"></i>Booked (company name shown)</span>
           <span class="k"><svg width="10" height="12" viewBox="0 0 10 12" aria-hidden="true"><path d="M5 11V2M1.8 5L5 1.6 8.2 5" fill="none" stroke="var(--ok)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Entry</span>
           <span class="k"><svg width="10" height="12" viewBox="0 0 10 12" aria-hidden="true"><path d="M5 1v9M1.8 7L5 10.4 8.2 7" fill="none" stroke="var(--red)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Exit</span>
@@ -1002,7 +1004,7 @@ footer p{color:var(--hero-muted);font-size:14px}
       <details><summary>What's included with a booth?</summary><p>A standard booth comes with the booth set-up and your printed backdrop, one table, two chairs and two exhibitor passes. Packages include more; see the Packages section for details. You can also add a television at your booth for an additional ₹2,500.</p></details>
       <details><summary>How do I book and pay?</summary><p>Booth registration closes on 20 December. Choose a booth on the floor plan, add any advertising you want and send your request to Keshav on WhatsApp or by email, straight from the page. No payment is taken on this website. For payment, contact Keshav Bhatta on <a href="tel:+917715079063"><b>+91 77150 79063</b></a> (call or WhatsApp), who will share either an invoice for bank payment or a Razorpay link, depending on how you prefer to pay. Keshav will also send you the booking contract to sign and stamp. Your booking is confirmed once we receive it.</p></details>
       <details><summary>Can I add advertising later?</summary><p>Yes, as long as there is still time before the deadline for that publication. If you want a DIVE ad in the week before the Forum, please book it early.</p></details>
-      <details><summary>Can I book a booth in the pre-function area?</summary><p>Yes. Booths PF-1, PF-2, PF-4, PF-5 and PF-6 are 6 ft booths you can book from the floor plan. The other pre-function booths are part of the Main Sponsor and Associate Sponsor packages. For anything else, contact Keshav on <a href="tel:+917715079063"><b>+91 77150 79063</b></a>.</p></details>
+      <details><summary>Can I book a booth in the pre-function area?</summary><p>Only as a sponsor. Booths PF-1, PF-2, PF-4, PF-5 and PF-6 are reserved for Associate Sponsors. The other pre-function booths are part of the Main Sponsor and Associate Sponsor packages. For anything else, contact Keshav on <a href="tel:+917715079063"><b>+91 77150 79063</b></a>.</p></details>
       <details><summary>Can more people from my team come?</summary><p>A 6 ft booth comes with two exhibitor passes and an 8 ft booth with three. If you need more, ask us before 25 December.</p></details>
       <details><summary>Can I bring my own display case, standee or screen?</summary><p>Yes, as long as it fits inside your booth. Send us the size by 25 December so we can check it fits and plan power if you need it.</p></details>
       <details><summary>What do DIVE, PFA and category partner mean?</summary><p><b>DIVE</b> is Retail Jeweller India's weekly email newsletter, sent to 15,000 jewellery retailers. <b>PFA</b> is the pre-function area, the foyer outside the ballroom where registration, tea and some booths are. A <b>category partner</b> is the Forum's official partner for a category (for example software or packaging), with the top package, a logo on the main backdrop and a mention from the stage. The 10-minute speaking opportunity on the main stage is available only to category partners.</p></details>
@@ -1194,7 +1196,8 @@ $('#gateForm').addEventListener('submit',e=>{e.preventDefault();const v=$('#gate
 const TIERS={
   blue:{name:'6 ft booth',size:'6 ft × 6 ft',area:36,price:75000,color:'var(--blue)'},
   green:{name:'8 ft booth',size:'8 ft × 6 ft',area:48,price:150000,color:'var(--green)'},
-  orange:{name:'Sponsor booth',size:'8 ft wide',area:null,price:null,color:'var(--orange)',sponsor:true,flag:'Main and Associate Sponsors only'}
+  orange:{name:'Sponsor booth',size:'8 ft wide',area:null,price:null,color:'var(--orange)',sponsor:true,flag:'Main and Associate Sponsors only'},
+  purple:{name:'Associate Sponsor booth',size:'6 ft × 6 ft',area:36,price:null,color:'var(--purple)',sponsor:true,flag:'Associate Sponsors only'}
 };
 const INCL=['Standard setup and branded backdrop','One table and two chairs','Two exhibitor passes'];
 const X=x=>(x-60)*.62, Y=y=>(y-20)*.62;
@@ -1209,8 +1212,8 @@ const add=(id,t,x1,y1,x2,y2)=>B.push({id,t,x1,y1,x2,y2});
 // island
 for(let i=0;i<7;i++){const y=120+i*38;add('BR-'+(i===0?23:24+i),'blue',892,y,918,y+38);add('BR-'+(i===0?24:23-i),'blue',918,y,944,y+38);}
 // pre-function
-add('PF-6','blue',380,494,427,530);add('PF-5','blue',480,494,528,530);add('PF-4','blue',528,494,576,530);
-add('PF-3','orange',745,494,808,530);add('PF-2','blue',872,494,914,530);add('PF-1','blue',914,494,956,530);
+add('PF-6','purple',380,494,427,530);add('PF-5','purple',480,494,528,530);add('PF-4','purple',528,494,576,530);
+add('PF-3','orange',745,494,808,530);add('PF-2','purple',872,494,914,530);add('PF-1','purple',914,494,956,530);
 add('PF-10','orange',493,605,552,645);add('PF-9','orange',650,605,708,645);add('PF-8','orange',723,605,782,645);add('PF-7','orange',797,605,856,645);
 
 // seeded randomness so the demo looks the same on every load
@@ -1220,7 +1223,7 @@ const TOP=new Set();
 const NAMES={'BR-1':'Inverness','BR-2':'IRYS','BR-5':'Tanika|Tech','BR-6':'Jewel|Casa','BR-9':'Aczet','BR-11':'IIG','BR-12':'Ashlyn','BR-14':'Alpha|ERP','BR-16':'Studex',
   'BR-23':'Atmosphere','BR-24':'Atmosphere','BR-17':'V-Designs','BR-30':'V-Designs','BR-28':'Swakrit|Design','BR-29':'Swakrit|Design','BR-18':'Casadevall','BR-19':'Casadevall',
   'PF-7':'De Beers','PF-8':'World Gold|Council','PF-9':'GIA','PF-3':'IAGES'};
-B.forEach(b=>{b.label=NAMES[b.id]||null;b.name=b.label?b.label.replace('|',' '):null;b.status=b.t==='orange'?'sponsor':b.name?'booked':'available';b.views=Math.round(4+rnd()*30+(TOP.has(b.id)?22:0));b.watching=0;b.top=TOP.has(b.id);});
+B.forEach(b=>{b.label=NAMES[b.id]||null;b.name=b.label?b.label.replace('|',' '):null;b.status=TIERS[b.t].sponsor?'sponsor':b.name?'booked':'available';b.views=Math.round(4+rnd()*30+(TOP.has(b.id)?22:0));b.watching=0;b.top=TOP.has(b.id);});
 const byId=id=>B.find(b=>b.id===id);
 
 function reasons(b){
@@ -1352,7 +1355,7 @@ function drawLabels(){
   Object.values(groups).forEach(bs=>{const label=bs[0].label;
     const x1=Math.min(...bs.map(b=>b.bx)),y1=Math.min(...bs.map(b=>b.by)),x2=Math.max(...bs.map(b=>b.bx+b.bw)),y2=Math.max(...bs.map(b=>b.by+b.bh));
     const cx=(x1+x2)/2,cy=(y1+y2)/2,w=x2-x1,h=y2-y1,rot=h>w*1.15,long=(rot?h:w)-3,short=(rot?w:h)-2;
-    const g=el('g',{class:'blabel'+(bs[0].t==='orange'?' sp':''),transform:rot?`rotate(-90 ${cx} ${cy})`:''},lblG);
+    const g=el('g',{class:'blabel'+(TIERS[bs[0].t].sponsor?' sp':''),transform:rot?`rotate(-90 ${cx} ${cy})`:''},lblG);
     const rows=[...label.split('|').map(s=>({s,small:false})),{s:bs.map(b=>b.id.split('-')[1]).join(' · '),small:true}];
     let fs=7;const ts=rows.map(r=>{const t=el('text',{x:cx,y:cy,'font-size':r.small?fs*.8:fs,'font-weight':r.small?600:800},g);t.textContent=r.s;return t;});
     const need=Math.max(...ts.map((t,i)=>{const m=t.getComputedTextLength()/(rows[i].small?.8:1);return m>0?m:rows[i].s.length*fs*.64;}));
@@ -1400,10 +1403,10 @@ const interestHTML=b=>'';
 function select(id){
   const b=byId(id);selected=id;b.views++;paint();
   const tier=TIERS[b.t];
-  const st={available:['Available','st-available'],held:['On hold','st-held'],booked:['Booked','st-booked'],sponsor:[b.name?'Sponsor':'Sponsors only','st-held']}[b.status];
+  const st={available:['Available','st-available'],held:['On hold','st-held'],booked:['Booked','st-booked'],sponsor:[b.name?'Sponsor':(b.t==='purple'?'Associate Sponsors only':'Sponsors only'),'st-held']}[b.status];
   const price=b.status==='booked'?'':tier.price?`${inr(tier.price)} <small>+ GST</small>`:tier.sponsor?(b.name?'':'Sponsor package'):'Price on request';
   const cta=b.status==='available'?`<button class="btn btn-red" type="button" id="goReserve" style="justify-content:center">Book this booth <span aria-hidden="true">→</span></button>`:
-    b.status==='sponsor'?`<p style="font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px">Booths in the pre-function area are part of the Main Sponsor and Associate Sponsor packages, so they can't be booked here. If you'd like to discuss sponsorship, please speak to your Retail Jeweller India contact.</p>`:
+    b.status==='sponsor'?`<p style="font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:12px">${b.t==='purple'?'This booth is reserved for Associate Sponsors':'Booths in the pre-function area are part of the Main Sponsor and Associate Sponsor packages'}, so ${b.t==='purple'?'it':'they'} can't be booked here. If you'd like to discuss sponsorship, please speak to your Retail Jeweller India contact.</p>`:
     b.status==='held'?`<button class="btn btn-ghost" type="button" disabled style="justify-content:center">Someone else is booking this booth. Please check again in a few minutes.</button>`:
     `<button class="btn btn-ghost" type="button" id="nearby" style="justify-content:center">Show available booths of this size</button>`;
   $('#panelEmpty').hidden=true;const body=$('#panelBody');body.hidden=false;
