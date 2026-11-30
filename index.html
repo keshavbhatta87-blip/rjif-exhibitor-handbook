@@ -430,6 +430,8 @@ html.phone .ballroom{grid-template-columns:repeat(2,1fr);gap:8px;margin-top:28px
 .venue-pics{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:420px}
 .venue-pics img{width:100%;height:100%;object-fit:cover;border-radius:12px}
 .venue-pics img:first-child{grid-row:span 2}
+.venue-pics.one{grid-template-columns:1fr;grid-template-rows:1fr}
+.venue-pics.one img:first-child{grid-row:auto}
 .addr{font-family:var(--f-display);font-weight:700;font-size:20px;line-height:1.35;margin-top:8px;letter-spacing:-.01em}
 .vlist{list-style:none;margin:18px 0 22px;padding:0;display:grid;gap:12px}
 .vlist li{display:grid;grid-template-columns:28px 1fr;gap:12px;font-size:15px}
@@ -696,7 +698,7 @@ footer p{color:var(--hero-muted);font-size:14px}
       <span class="jfill" aria-hidden="true"></span>
       <li><span class="jn">1</span><span class="jd">Now</span><b>Choose a booth</b><p>Pick a spot on the floor plan. Blue booths are 6 ft wide, green booths are 8 ft.</p><a href="#floor">Floor plan →</a></li>
       <li><span class="jn">2</span><span class="jd">By 20 Dec</span><b>Book your booth</b><p>Registration closes on 20 December. Request a booth here, and you'll get an invoice or a Razorpay link to pay.</p><a href="#packages">Packages →</a></li>
-      <li><span class="jn">3</span><span class="jd">By 25 Dec</span><b>Send your artwork and catalogue page</b><p>Backdrop and social media artwork, your logo, and your page for the Forum catalogue book.</p><a href="#requirements">Checklist →</a></li>
+      <li><span class="jn">3</span><span class="jd">By 25 Dec</span><b>Send your artwork and catalogue page</b><p>Backdrop artwork, social media artwork (1080 × 1350 px for a reel, or 1080 × 1080 px square for a picture), your logo, and your page for the Forum catalogue book.</p><a href="#requirements">Checklist →</a></li>
       <li><span class="jn">4</span><span class="jd">By 25 Dec</span><b>Send pass names</b><p>Two people for a 6 ft booth, three for an 8 ft booth. Mention it if you need power or a screen.</p><a href="#requirements">Checklist →</a></li>
       <li><span class="jn">5</span><span class="jd">6 Jan, early morning</span><b>Set up your booth</b><p>Arrive early with your products, brochures and anything you need for demos.</p><a href="#day">Forum day →</a></li>
       <li><span class="jn">6</span><span class="jd">6 Jan</span><b>Forum day</b><p>Meet delegates at your booth from registration through to the last session.</p><a href="#day">Forum day →</a></li>
@@ -910,7 +912,7 @@ footer p{color:var(--hero-muted);font-size:14px}
     </div>
     <div class="day-grid">
       <div class="eve reveal">
-        <img data-k="day-crowd" alt="A full ballroom of delegates at the Forum, seen from above" loading="lazy" decoding="async">
+        <img data-k="day-crowd" alt="Delegates filling every seat at the Forum tables" loading="lazy" decoding="async">
         <div><span class="eyebrow">6 January · Early morning</span><h3>Set-up</h3>
           <p>Your booth and backdrop will be ready when you arrive. Come in early to arrange your products and check that your screen or laptop works, so you are ready before registration opens.</p></div>
       </div>
@@ -979,10 +981,8 @@ footer p{color:var(--hero-muted);font-size:14px}
           <a class="btn btn-ghost" href="#floor">See the floor plan</a>
         </div>
       </div>
-      <div class="venue-pics reveal" id="venuePics">
-        <img data-k="venue-arrival" alt="Delegates arriving at the venue" loading="lazy" decoding="async">
-        <img data-k="venue-ballroom" alt="The Grand Ballroom during the Forum" loading="lazy" decoding="async">
-        <img data-k="venue-tables" alt="Round tables in the ballroom" loading="lazy" decoding="async">
+      <div class="venue-pics one reveal" id="venuePics">
+        <img data-k="venue-hotel" alt="The entrance of Grand Hyatt Mumbai at dusk" loading="lazy" decoding="async">
       </div>
     </div>
 
@@ -1010,7 +1010,7 @@ footer p{color:var(--hero-muted);font-size:14px}
       <details><summary>What do DIVE, PFA and category partner mean?</summary><p><b>DIVE</b> is Retail Jeweller India's weekly email newsletter, sent to 15,000 jewellery retailers. <b>PFA</b> is the pre-function area, the foyer outside the ballroom where registration, tea and some booths are. A <b>category partner</b> is the Forum's official partner for a category (for example software or packaging), with the top package, a logo on the main backdrop and a mention from the stage. The 10-minute speaking opportunity on the main stage is available only to category partners.</p></details>
       <details><summary>Who else is exhibiting?</summary><p>Companies from across categories take part: any business that can support or grow a jewellery retail business, from technology, store design and display to marketing, packaging, finance and training. Booked booths are shown on the floor plan with the company name.</p></details>
       <details><summary>What if I need to cancel?</summary><p>Once your booking is confirmed and your booth, media or branding space has been reserved, any cancellation or change needs the organiser's written approval and is subject to the event policy. Your booking is confirmed when we receive your signed and stamped booking contract. If the Forum is postponed, moved or changed for reasons beyond our control, your booking and deliverables move to the new date or schedule. The full terms are in the booking contract.</p></details>
-      <details><summary>Who do I contact?</summary><p>Your Retail Jeweller India account manager, or the contact in your booking email. <span class="flag">Contact to be added</span></p></details>
+      <details><summary>Who do I contact?</summary><p>Keshav Bhatta, on <a href="tel:+917715079063">+91 77150 79063</a> (call or <a href="https://wa.me/917715079063" target="_blank" rel="noopener">WhatsApp</a>) or <a href="mailto:keshav.bhatta@theretailjeweller.com">keshav.bhatta@theretailjeweller.com</a>.</p></details>
     </div>
   </div>
 </section>
@@ -1091,7 +1091,8 @@ const P = {
   'reg-1':['Delegates at the registration desk',''],
   'reg-2':['Delegates collecting their badges at registration',''],
   'fan-iig':['Two exhibitors smiling at their booth',''],
-  'day-crowd':['A full ballroom of delegates at the Forum, seen from above',''],
+  'venue-hotel':['Grand Hyatt Mumbai, the venue (photo: Hyatt)',''],
+  'day-crowd':['Delegates filling every seat at the Forum tables',''],
   'stage-panel-wide':['A panel discussion on the main stage',''],
   'seat-1':['Delegates at their tables in the ballroom',''],
   'seat-2':['Delegates at their tables in the ballroom',''],
@@ -1534,7 +1535,7 @@ function renderCo(){
       <div class="send-row"><a class="btn btn-red" href="${wa}" target="_blank" rel="noopener">Send on WhatsApp <span aria-hidden="true">→</span></a><a class="btn btn-ghost" href="${mail}" target="_blank" rel="noopener">Send by email</a></div>
       <details class="msg-preview"><summary>See the message</summary><pre>${esc(msg)}</pre></details>
       <div style="width:min(440px,100%);text-align:left">${payCard()}</div>
-      <ol class="next"><li>Send your backdrop and social media artwork by <b>25 December</b></li><li>Send your catalogue page and logo by <b>25 December</b></li><li>Send exhibitor pass names by <b>25 December</b></li>${co.add.has('dive')?"<li>We'll contact you about the artwork for your DIVE ads</li>":''}</ol>
+      <ol class="next"><li>Send your backdrop and social media artwork (1080 × 1350 px for a reel, or 1080 × 1080 px for a picture) by <b>25 December</b></li><li>Send your catalogue page and logo by <b>25 December</b></li><li>Send exhibitor pass names by <b>25 December</b></li>${co.add.has('dive')?"<li>We'll contact you about the artwork for your DIVE ads</li>":''}</ol>
       <button class="btn btn-red" type="button" data-close>Back to the handbook</button></div>`;}
   $('#coBody').innerHTML=`<div class="co-main" ${s===4?'style="grid-column:1/-1"':''}>${main}</div>${s<4?`<aside class="co-side">${side()}</aside>`:''}`;
   const nx=$('#coNext');if(nx)nx.onclick=()=>{co.step++;renderCo();};
@@ -1600,7 +1601,7 @@ $('#catSample').onclick=()=>openLB('RJIF 2026 catalogue',CAT);
   $('#cdNext').innerHTML=nx?`Next: <b>${nx.t}</b>${fmt(nx.d)}, ${days(Math.round((nx.d-today)/day))}`:'';
   const ymd=d=>d.getFullYear()+String(d.getMonth()+1).padStart(2,'0')+String(d.getDate()).padStart(2,'0');
   const ev=[[D(2026,12,20),'RJIF 2027: last day to book a booth','Booth registration for the Retail Jeweller India Forum closes on 20 December.'],
-    [D(2026,12,25),'RJIF 2027: send all exhibitor materials','Pass names, backdrop artwork (high-resolution PDF), social media artwork, catalogue page (150-word profile, 9 x 8 in ad image, founder photo, contact details) and logo (PDF and PNG).'],
+    [D(2026,12,25),'RJIF 2027: send all exhibitor materials','Pass names, backdrop artwork (high-resolution PDF), social media artwork (1080 x 1350 px for a reel, or 1080 x 1080 px square for a picture), catalogue page (150-word profile, 9 x 8 in ad image, founder photo, contact details) and logo (PDF and PNG).'],
     [forum,'Retail Jeweller India Forum 2027','Arrive early to set up your booth, and collect your passes at the registration desk in the ballroom lobby.']];
   const gcal=([d,t,desc])=>{const n=new Date(d.getTime()+day);return 'https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(t)+'&dates='+ymd(d)+'/'+ymd(n)+'&details='+encodeURIComponent(desc)+'&location='+encodeURIComponent('Grand Hyatt, Santacruz (East), Mumbai');};
   const menu=$('#calMenu');
