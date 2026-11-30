@@ -1331,7 +1331,7 @@ function drawLabels(){
     const g=el('g',{class:'blabel'+(bs[0].t==='orange'?' sp':''),transform:rot?`rotate(-90 ${cx} ${cy})`:''},lblG);
     const rows=[...label.split('|').map(s=>({s,small:false})),{s:bs.map(b=>b.id.split('-')[1]).join(' · '),small:true}];
     let fs=7;const ts=rows.map(r=>{const t=el('text',{x:cx,y:cy,'font-size':r.small?fs*.8:fs,'font-weight':r.small?600:800},g);t.textContent=r.s;return t;});
-    const need=Math.max(...ts.map((t,i)=>t.getComputedTextLength()/(rows[i].small?.8:1)));
+    const need=Math.max(...ts.map((t,i)=>{const m=t.getComputedTextLength()/(rows[i].small?.8:1);return m>0?m:rows[i].s.length*fs*.64;}));
     if(need>0)fs=Math.min(fs,fs*long/need);fs=Math.min(fs,short/(rows.length*1.12));
     const lh=fs*1.12,top=cy-(rows.length-1)*lh/2;
     ts.forEach((t,i)=>{t.setAttribute('font-size',(rows[i].small?fs*.8:fs).toFixed(2));t.setAttribute('y',(top+i*lh).toFixed(2));});
@@ -1339,6 +1339,7 @@ function drawLabels(){
   });
 }
 drawLabels();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{drawLabels();paint();});
+if(window.ResizeObserver){let lastW=0;new ResizeObserver(en=>{const w=en[0].contentRect.width;if(w>0&&lastW===0){drawLabels();paint();}lastW=w;}).observe(svg);}
 let filt='all',onlyOpen=false,selected=null;
 function renderPick(){const box=$('#boothPick');if(!box)return;
   const groups=[['blue','6 ft booths · ₹75,000'],['green','8 ft booths · ₹1,50,000']];
