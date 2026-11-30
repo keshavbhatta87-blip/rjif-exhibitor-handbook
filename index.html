@@ -875,7 +875,7 @@ footer p{color:var(--hero-muted);font-size:14px}
             <li>Photo of your owner or founder, high-resolution PNG</li>
             <li>Contact details: contact person's name, mobile number, email and website</li>
           </ul>
-          <button type="button" class="sample" id="catSample"><img src="t_catalogue-sample.jpg" alt="" loading="lazy" decoding="async"><span>See a page from last year's catalogue</span></button>
+          <button type="button" class="sample" id="catSample"><img src="t_cat-01.jpg" alt="" loading="lazy" decoding="async"><span>Browse last year's catalogue (25 pages)</span></button>
         </div></li>
         <li class="reveal"><span class="di">5</span><div><b>Company logo</b><p>High resolution, in both PDF and PNG.</p></div></li>
       </ol>
@@ -1101,7 +1101,31 @@ const P = {
   'seat-8':['Delegates at their tables in the ballroom',''],
   'fan-gia':['An exhibitor smiling with a visitor at a booth',''],
   'fan-smile':['A visitor laughing with exhibitors at a booth',''],
-  'catalogue-sample':['A company page from the RJIF 2025 catalogue book',''],
+  'cat-01':['RJIF 2026 catalogue, page 1 of 25',''],
+  'cat-02':['RJIF 2026 catalogue, page 2 of 25',''],
+  'cat-03':['RJIF 2026 catalogue, page 3 of 25',''],
+  'cat-04':['RJIF 2026 catalogue, page 4 of 25',''],
+  'cat-05':['RJIF 2026 catalogue, page 5 of 25',''],
+  'cat-06':['RJIF 2026 catalogue, page 6 of 25',''],
+  'cat-07':['RJIF 2026 catalogue, page 7 of 25',''],
+  'cat-08':['RJIF 2026 catalogue, page 8 of 25',''],
+  'cat-09':['RJIF 2026 catalogue, page 9 of 25',''],
+  'cat-10':['RJIF 2026 catalogue, page 10 of 25',''],
+  'cat-11':['RJIF 2026 catalogue, page 11 of 25',''],
+  'cat-12':['RJIF 2026 catalogue, page 12 of 25',''],
+  'cat-13':['RJIF 2026 catalogue, page 13 of 25',''],
+  'cat-14':['RJIF 2026 catalogue, page 14 of 25',''],
+  'cat-15':['RJIF 2026 catalogue, page 15 of 25',''],
+  'cat-16':['RJIF 2026 catalogue, page 16 of 25',''],
+  'cat-17':['RJIF 2026 catalogue, page 17 of 25',''],
+  'cat-18':['RJIF 2026 catalogue, page 18 of 25',''],
+  'cat-19':['RJIF 2026 catalogue, page 19 of 25',''],
+  'cat-20':['RJIF 2026 catalogue, page 20 of 25',''],
+  'cat-21':['RJIF 2026 catalogue, page 21 of 25',''],
+  'cat-22':['RJIF 2026 catalogue, page 22 of 25',''],
+  'cat-23':['RJIF 2026 catalogue, page 23 of 25',''],
+  'cat-24':['RJIF 2026 catalogue, page 24 of 25',''],
+  'cat-25':['RJIF 2026 catalogue, page 25 of 25',''],
   'hero-crowd':['A full ballroom at RJIF 2026',''],
   'why-handshake':['Two delegates shaking hands',''],
   'why-friends':['A group of delegates smiling together',''],
@@ -1552,7 +1576,8 @@ function drawBackdrop(){
 $$('#bdSize button').forEach(b=>b.onclick=()=>{bdW=+b.dataset.w;$$('#bdSize button').forEach(x=>x.setAttribute('aria-pressed',x===b));drawBackdrop();});
 $('#bdFile').addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=()=>{bdImg=r.result;drawBackdrop();};r.readAsDataURL(f);});
 drawBackdrop();
-$('#catSample').onclick=()=>openLB('Catalogue book sample',['catalogue-sample']);
+const CAT=Array.from({length:25},(_,i)=>'cat-'+String(i+1).padStart(2,'0'));
+$('#catSample').onclick=()=>openLB('RJIF 2026 catalogue',CAT);
 
 /* ---------- day line ---------- */
 
